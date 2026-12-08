@@ -1,0 +1,9 @@
+# Asistente Furhat offline (Ubuntu, Python 3.10+)
+numpy
+sounddevice
+faster-whisper          # reconocimiento de voz (trae onnxruntime y el detector de voz Silero)
+ollama                  # cliente de Python para Llama en Ollama
+piper-tts>=1.3          # voz en español generada en el PC
+furhat-remote-api       # control del robot por la red local
+opencv-python>=4.8,<5   # YuNet/SFace (>=4.8) y cascadas de Haar (OpenCV 5 ya no las trae)
+pyzmq                   # cámara del Furhat
